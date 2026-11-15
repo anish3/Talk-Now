@@ -13,6 +13,7 @@ const allowedOrigins = [
   "http://127.0.0.1:3001",
   "http://127.0.0.1:3100",
   "https://talk-now-nine.vercel.app",
+  "https://talk-now.embarko.app",
 ];
 
 app.use(cors({
